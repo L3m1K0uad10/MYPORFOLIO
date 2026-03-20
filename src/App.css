@@ -1,0 +1,84 @@
+.app-container {
+    width: 65%;       
+    margin: 0 auto;   
+    /* min-height: 100vh;  */
+       
+}
+
+
+/* Profile Page */
+.profile-page {
+    display: flex;
+    flex-direction: column; 
+    height: 100vh;          
+}
+
+.profile-page header {
+    height: 60px;               
+    display: flex;
+    justify-content: center;
+    align-items: center;        
+    gap: 20px;
+}
+
+.profile-page img {
+    width: 400px;
+    height: 400px;
+}
+
+.profile-page .profile-content {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    gap: 20px;
+    flex: 1;                 
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+.profile-page .profile-links {
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-project {
+    display: inline-flex;            
+    align-items: center;
+    gap: 8px;                        
+    padding: 10px 20px;              
+    background-color: #007BFF;       
+    color: white;                     
+    font-weight: 600;
+    /* border-radius: 8px; */               
+    text-decoration: none;            
+    transition: all 0.3s ease;        
+}
+
+.btn-project:hover {
+    background-color: #0056b3;       
+    transform: translateY(-2px);     
+    cursor: pointer;
+}
+
+.btn-project:active {
+    transform: translateY(0);
+}
